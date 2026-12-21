@@ -1,0 +1,102 @@
+/* 1. Thân trang */
+body {
+  font-family: 'Source Sans 3', Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #2a2433;
+  background-color: #faf7fc;
+}
+
+/* 2. Tên tiệm (Site Name) */
+.site-name {
+  font-family: Montserrat, Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #4b2a75;
+}
+
+/* 3. Liên kết điều hướng */
+nav a {
+  font-weight: 700;
+  text-decoration: none;
+  color: #4b2a75;
+}
+
+/* 4. Tiêu đề mục */
+h2 {
+  font-family: Montserrat, Arial, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #4b2a75;
+}
+
+/* 5. Chân trang */
+footer {
+  font-size: 14px;
+  color: #5d5666;
+}
+
+/* 6. Khối tiêu đề lớn (Hero) */
+.hero {
+  background-color: #4b2a75;
+  padding: 40px 24px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+/* 7. Tiêu đề lớn (Hero / Title) */
+.hero-title {
+  font-family: Montserrat, Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #ffffff;
+}
+
+/* 8. Câu dẫn (Hero / Subtitle) */
+.hero-subtitle {
+  font-size: 18px;
+  color: #e7dcf4;
+}
+
+/* 9. Phần chung của mọi nút (Btn) */
+.btn {
+  font-weight: 700;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+}
+
+/* 10. Nút chính (Btn / Primary) */
+.btn-primary {
+  color: #2a1846;
+  background-color: #ffc845;
+  border: 2px solid #ffc845;
+}
+
+/* 11. Nút phụ (Btn / Secondary) */
+.btn-secondary {
+  color: #4b2a75;
+  background-color: #ffffff;
+  border: 2px solid #4b2a75;
+}
+
+/* 12. Khối trích dẫn (Quote Card) */
+.quote-card {
+  font-size: 20px;
+  line-height: 1.5;
+  background-color: #f1eaf8;
+  padding: 16px 24px;
+  border-left: 6px solid #4b2a75;
+  border-radius: 8px;
+}
+
+/* 13. Dòng tác giả (Quote Author) */
+.quote-author {
+  font-size: 15px;
+  font-weight: 700;
+  color: #5d5666;
+  padding: 0 40px;
+  text-align: right;
+}
